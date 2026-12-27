@@ -34,15 +34,7 @@
   ],
   "wallpaper": "https://liu.chuqiuyu.workers.dev",
   "sites": [
-    {
-      "key": "❤探探资源",
-      "name": "❤探探资源",
-      "type": 1,
-      "api": "https://apittzy.com/api.php/provide/vod/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+   
     {
       "key": "❤大地资源",
       "name": "❤大地资源",
@@ -52,15 +44,7 @@
       "quickSearch": 0,
       "filterable": 0
     },
-    {
-      "key": "❤老鸭资源",
-      "name": "❤老鸭资源",
-      "type": 1,
-      "api": "https://api.apilyzy.com/api.php/provide/vod/",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 0
-    },
+   
     {
       "key": "❤番号资源",
       "name": "❤番号资源",
@@ -79,23 +63,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "皇冠资源",
-      "name": "皇冠资源",
-      "type": 1,
-      "api": "https://hghhh.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "❤CK资源",
-      "name": "❤CK资源",
-      "type": 1,
-      "api": "http://www.feifei67.com/api.php/provide/vod/",
-      "searchable": 0,
-      "quickSearch": 0
-    },
+    
     {
       "key": "zp059",
       "name": "番号资源",
@@ -105,16 +73,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
-    {
-      "key": "老鸭资源",
-      "name": "老鸭资源",
-      "type": 0,
-      "api": "https://api.apilyzy.com/api.php/provide/vod/at/xml",
-      "playUrl": "https://player.77lehuo.com/aliplayer/?url=",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+   
     {
       "key": "金鹰",
       "name": "金鹰",
@@ -123,65 +82,7 @@
       "searchable": 1,
       "quickSearch": 0
     },
-    {
-      "key": "J",
-      "name": "J",
-      "type": 0,
-      "api": "http://mygzycj.com/api.php?ac=list",
-      "playUrl": "",
-      "categories": [],
-      "quickSearch": 0
-    },
-    {
-      "key": "花椒资源",
-      "name": "花椒资源",
-      "type": 0,
-      "api": "https://apihjzy.com/api.php/provide/vod/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "*花椒资源",
-      "name": "*花椒资源",
-      "type": 1,
-      "api": "https://apihjzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 0
-    },
-    {
-      "key": "*JAV名优馆",
-      "name": "*JAV名优馆",
-      "type": 0,
-      "api": "http://mygzycj.com/api.php?ac=videolist",
-      "searchable": 1,
-      "quickSearch": 0
-    },
-    {
-      "key": "*久草资源",
-      "name": "*久草资源",
-      "type": 0,
-      "api": "http://jcspcj8.com/api?ac=videolist",
-      "searchable": 1,
-      "quickSearch": 0
-    },
-    {
-      "key": "*字幕网",
-      "name": "*字幕网",
-      "type": 0,
-      "api": "http://zmcj88.com/sapi?ac=videolist",
-      "searchable": 1,
-      "quickSearch": 0
-    },
-    {
-      "key": "探探资源",
-      "name": "探探资源",
-      "type": 0,
-      "api": "https://apittzy.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+   
     {
       "key": "b0684274-ce9e-5d4f-bf54-f61afbdaf49d",
       "name": "玉兔",
@@ -227,15 +128,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "f951be46-17fa-5f4f-9f41-ff25d21e8d74",
-      "name": "花椒",
-      "type": 0,
-      "api": "https://cj.apihjzy.com/inc/api.php",
-      "searchable": 2,
-      "quickSearch": 1,
-      "filterable": 1
-    },
+    
     {
       "key": "2286c2fd-8e65-52d2-9a7a-f21ec0cae006",
       "name": "辣椒2",
@@ -254,24 +147,7 @@
       "quickSearch": 1,
       "filterable": 1
     },
-    {
-      "key": "天美AV",
-      "name": "天美AV",
-      "type": 1,
-      "api": "https://tmav.art/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "极致资源",
-      "name": "极致资源",
-      "type": 1,
-      "api": "https://jizhiapi.com/api.php/provide/vod/?ac=list  ",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
+   
     {
       "key": "155资源",
       "name": "155资源",
@@ -308,33 +184,7 @@
       "quickSearch": 1,
       "filterable": 0
     },
-    {
-      "key": "泡芙资源",
-      "name": "泡芙资源",
-      "type": 1,
-      "api": "http://zmcj88.com/api?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "森林资源",
-      "name": "森林资源",
-      "type": 1,
-      "api": "https://madoucun.com//api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "极速官采",
-      "name": "极速官采",
-      "type": 1,
-      "api": "http://gc.zhuijuba.vip/api.php/provide/vod/",
-      "playUrl": "",
-      "searchable": 1,
-      "quickSearch": 1
-    },
+   
     {
       "key": "jkunzy.com",
       "name": "💕jkun(直连)",
